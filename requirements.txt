@@ -1,0 +1,10 @@
+jupyterlab
+pandas
+numpy
+matplotlib
+seaborn
+scipy
+missingno
+scikit-learn
+ydata-profiling
+kagglehub[pandas-datasets]
